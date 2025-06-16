@@ -23,7 +23,7 @@ Building tech wealth and finding my nerdjoy.</b>
 
 ## 🚀 Current Main Projects
 
-### [evals.ax](https://github.com/esthor/evals.ax)
+### [evals.ax](https://evals.ax)
 *Open-source framework for agent and MCP authors to develop, run, and share evals with ease.*
 
 - GUIs and APIs for building and running evals
