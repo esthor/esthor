@@ -11,7 +11,7 @@ Building tech wealth and finding my nerdjoy.</b>
 </p>
 
 ---
-
+<!--
 ## 🧠 Current Focus
 
 - **LLM-Based Agents:** Architecting, building, and optimizing autonomous agents powered by Large Language Models.
@@ -41,7 +41,7 @@ Building tech wealth and finding my nerdjoy.</b>
 - 💡 Turns out a lot of things for accessibility for agents also translate into better web experiences for humans
 
 ---
-
+-->
 ### [allthingsweb.dev](https://allthingsweb.dev)
 *Bay Area meetup community for web & AI enthusiasts.*
 
