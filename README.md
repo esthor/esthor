@@ -66,8 +66,9 @@ Building tech wealth and finding my nerdjoy.</b>
 
 ---
 -->
-## 📊 GitHub Stats
 <!--
+## GitHub Stats
+
 <p align="center">
   <img src="https://github-readme-stats-one-iota.vercel.app/api?username=esthor&show_icons=true&rank_icon=percentile&include_all_commits=true&hide=issues&theme=dracula#gh-dark-mode-only" alt="esthor's GitHub Stats" />
 </p>
@@ -75,7 +76,7 @@ Building tech wealth and finding my nerdjoy.</b>
 ---
 -->
 
-## 🏃 Most Used Languages (Last Week)
+## Most Used Languages (Last Week)
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/wakatime?username=esthor&layout=compact&theme=dracula#gh-dark-mode-only" alt="WakaTime Stats" />
@@ -83,7 +84,7 @@ Building tech wealth and finding my nerdjoy.</b>
 
 ---
 
-## 🤝 Connect with Me
+## Connect
 
 <p align="center">
   <a href="https://x.com/esthor">Twitter</a> &nbsp;|&nbsp;
