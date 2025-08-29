@@ -67,12 +67,13 @@ Building tech wealth and finding my nerdjoy.</b>
 ---
 -->
 ## 📊 GitHub Stats
-
+<!--
 <p align="center">
   <img src="https://github-readme-stats-one-iota.vercel.app/api?username=esthor&show_icons=true&rank_icon=percentile&include_all_commits=true&hide=issues&theme=dracula#gh-dark-mode-only" alt="esthor's GitHub Stats" />
 </p>
 
 ---
+-->
 
 ## 🏃 Most Used Languages (Last Week)
 
