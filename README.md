@@ -42,12 +42,12 @@ Building tech wealth and finding my nerdjoy.</b>
 
 ---
 -->
-### [allthingsweb.dev](https://allthingsweb.dev)
-*Bay Area meetup community for web & AI enthusiasts.*
+### [allthings.dev](https://allthings.dev)
+*Evenings for people who build software. In the neighborhoods of San Francisco.*
 
-- Monthly meetups, events, hackathons, and conferences in San Francisco
-- Building an open community for any and all web devs and AI builders for collaboration and learning
-- No matter your level (trying to break into tech or famous library builder) you are just as welcome as everyone else
+- An open community for people who build software in San Francisco, which Andre and I started in 2024 (formerly All Things Web, React Bay Area and Remix Bay Area)
+- Everyone is welcome, from the person a month into their first job to the maintainer of a library you install every day
+- An open door and a high bar: what goes on stage has earned its place
 
 ---
 <!--
